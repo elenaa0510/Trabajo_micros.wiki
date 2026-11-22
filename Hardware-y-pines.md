@@ -8,9 +8,9 @@
 - **4 potenciómetros:** permiten seleccionar cada dígito (`0` a `9`) de la combinación a través del convertidor analógico-digital (ADC).
 - **Display de combinación:** muestra en tiempo real los 4 dígitos seleccionados con los potenciómetros.
 - **3 botones:**
-  - Botón de **ON**.
-  - Botón de **OFF**.
-  - Botón de **Validar / Reset**.
+  - Botón de **ON/OFF**.
+  - Botón de **Validar**
+  - Botón de **Reset**.
 - **4 LEDs de pistas:** indican la cercanía del intento respecto al valor correcto:
   - **Caliente:** a 1 posición por encima o por debajo.
   - **Templado:** a 2 posiciones por encima o por debajo.
@@ -24,7 +24,7 @@ La configuración de pines está planteada, pero puede cambiar durante la integr
 
 - **Potenciómetros (ADC):** *(pendiente de añadir pines finales)*
 - **Display de combinación:** *(pendiente de añadir pines finales)*
-- **Botones (ON, OFF, Validar/Reset):** *(pendiente de añadir pines finales)*
+- **Botones (ON/OFF, Validar, Reset):** *(pendiente de añadir pines finales)*
 - **LEDs (Frío, Templado, Caliente, Verde):** *(pendiente de añadir pines finales)*
 - **Zumbador:** *(pendiente de añadir pines finales)*
 - **Display de cuenta atrás (si se añade):** *(pendiente de añadir pines finales)*
