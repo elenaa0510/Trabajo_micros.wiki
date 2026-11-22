@@ -13,4 +13,4 @@ El proyecto está implementado en C dentro de **STM32CubeIDE**, repartido en par
 - **`zumbador.c` / `zumbador.h`:** señales acústicas del zumbador.
 
 ## Flujo de la máquina de estados
-La máquina de estados coordina la partida en función de los botones (**ON**, **OFF**, **Validar / Reset**), la validación de la clave y el temporizador, conectando los módulos anteriores durante la integración general.
+La máquina de estados coordina la partida en función de los botones (**ON/OFF**, **Validar**, **Reset**), la validación de la clave y el temporizador, conectando los módulos anteriores durante la integración general.
