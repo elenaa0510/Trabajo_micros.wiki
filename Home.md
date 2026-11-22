@@ -26,7 +26,7 @@ En cada partida se genera una clave aleatoria de 4 dígitos. El jugador ajusta c
 | **Sofía** | Lógica de pistas (*frío / templado / caliente*), control de LEDs y zumbador (*buzzer*). |
 
 ## Páginas de la Wiki
-- [[Hardware y pines]] — Placa, periféricos, señales y tabla de pines (lista para rellenar los pines definitivos).
+- [[Hardware y pines]] — Placa, periféricos, señales y tabla de pines.
 - [[Reglas y logica del juego]] — Clave aleatoria, validación, pistas frío/templado/caliente y temporizador.
 - [[Arquitectura y maquina de estados]] — Organización en `.c`/`.h`, estados del sistema e integración.
 - [[Pruebas y funcionalidades futuras]] — Estado de pruebas actuales, integración pendiente, display de tiempo, puntuación y ranking.
