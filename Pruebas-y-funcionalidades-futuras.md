@@ -8,6 +8,7 @@
 ## Próximos pasos
 - Juntar todos los módulos en el proyecto y comprobar que funcionan en conjunto.
 - Completar los pines definitivos cuando queden cerrados al final.
+- Corrección de uno de los potenciómetros ya que es de 180 grados en vez de 270 grados como los otros tres potenciómetros. 
 
 ## Funcionalidades futuras / optativas
 - **Display de cuenta atrás:** mostrar el tiempo restante en otro display.
